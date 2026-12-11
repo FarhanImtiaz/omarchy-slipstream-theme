@@ -1,0 +1,38 @@
+# Slipstream — F1 night-race theme
+# Carbon fibre, racing red, and the timing-screen colours:
+# purple = fastest sector, green = personal best, yellow = flag.
+mode = "dark"
+
+accent = "#e10600"
+selection = "#4a0b08"
+muted = "#4a4a54"
+
+background = "#0b0b0e"
+dark_background = "#070709"
+darker_background = "#030304"
+lighter_background = "#18181d"
+
+foreground = "#ececf1"
+dark_foreground = "#6c6c78"
+light_foreground = "#b9b9c4"
+bright_foreground = "#ffffff"
+
+red = "#ff1e10"
+yellow = "#ffd400"
+orange = "#ff7a00"
+green = "#00e04b"
+cyan = "#00d7c3"
+blue = "#2b8cff"
+magenta = "#b13cff"
+brown = "#7a2a14"
+
+bright_red = "#ff5a4a"
+bright_yellow = "#ffe455"
+bright_green = "#4dff85"
+bright_cyan = "#5cf2e2"
+bright_blue = "#6aaeff"
+bright_magenta = "#cf7dff"
+
+# Window borders: red → orange → yellow, like a rev-light strip
+hyprland_active_border = "rgba(e10600ff) rgba(ff7a00ff) rgba(ffd400ff) 45deg"
+hyprland_inactive_border = "rgba(2a2a30aa)"
