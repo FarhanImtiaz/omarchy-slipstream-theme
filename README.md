@@ -58,7 +58,7 @@ omarchy theme remove slipstream   # uninstall
 
 ## License
 
-The theme files are [MIT licensed](LICENSE). The wallpapers are free for personal, non-commercial use only. See [LICENSE](LICENSE) for details.
+The theme files are [MIT licensed](LICENSE). The wallpapers are free for personal, non-commercial use only. See [WALLPAPERS.md](WALLPAPERS.md) for the image terms.
 
 ## Disclaimer
 
