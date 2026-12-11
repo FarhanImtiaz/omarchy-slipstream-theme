@@ -56,6 +56,10 @@ omarchy theme update              # pull the latest version
 omarchy theme remove slipstream   # uninstall
 ```
 
+## License
+
+The theme files are [MIT licensed](LICENSE). The wallpapers are free for personal, non-commercial use only. See [LICENSE](LICENSE) for details.
+
 ## Disclaimer
 
 This is a fan-made, non-commercial project. It isn't affiliated with, endorsed by, or connected to Formula 1, the FIA, or any team or sponsor. All team names, liveries and logos are trademarks of their respective owners. The wallpapers are AI-generated artwork.
